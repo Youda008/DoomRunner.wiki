@@ -48,9 +48,9 @@ This leaves us with 3 combinations that have a valid use case:
 * 64-bit MSVCRT Qt5 ← for 64 bit Windows Vista, 7 or 8
 * 64-bit UCRT Qt6 ← for 64 bit Windows 10 or later
 
-However to save myself some work and make the choice a little less complicated, i decided to disregard the middle option and only provide 2 builds that i named **Modern** and **Legacy**, with the meaning as follows:
+However to save myself some work and make the choice a little less complicated, i decided to disregard the middle option and only provide 2 builds that i named **Recent** and **Legacy**, with the meaning as follows:
 
 * **Legacy** (32-bit MSVCRT Qt5) ← for 32 or 64 bit Windows Vista, 7 or 8
-* **Modern** (64-bit UCRT Qt6) ← for 64 bit Windows 10 or later
+* **Recent** (64-bit UCRT Qt6) ← for 64 bit Windows 10 or later
 
 People with 64 bit Windows Vista, 7 or 8 have two options. Either they can just use Legacy, because 32 bit applications still work on 64 bit system, or they can attempt to [manually install UCRT](https://support.microsoft.com/en-us/topic/update-for-universal-c-runtime-in-windows-c0514201-7fe6-95a3-b0a5-287930f3560c) to their system to allow the application to start, but there is no guarantee that the Qt 6 will work correctly.
